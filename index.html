@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SamuraiMocha's Palace</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        gap: 30px;
+        background: #f2f2f2;
+        font-family: Arial, sans-serif;
+    }
+    h1 {
+        font-size: 2rem;
+        color: #333;
+    }
+    .box-container {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+    .box {
+        width: 200px;
+        height: 200px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: transform 0.2s;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: white;
+        text-decoration: none;
+    }
+    .box:hover {
+        transform: scale(1.05);
+    }
+
+    /* Renkler */
+    .pink { background: #ff6eb4; }       /* Pembe */
+    .ice { background: #aeefff; color:#333; } /* Buz rengi */
+    .gray { background: #7f8c8d; }       /* Gri */
+
+    @media (max-width: 600px) {
+        .box-container {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+<body>
+    <h1>SamuraiMocha's Palace</h1>
+    <div class="box-container">
+        <a href="https://samuraimocha.itch.io/deliverydriver2d" class="box pink">Play</a>
+        <a href="https://samuraimocha.itch.io/snowboard2d" class="box ice">Play</a>
+        <a href="https://itch.io" class="box gray">Play</a>
+    </div>
+</body>
+</html>
